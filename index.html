@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paris Automation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-dark: #00365d;
+      --brand-blue: #0098cf;
+      --white: #ffffff;
+      --black: #000000;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Mulish', sans-serif;
+      line-height: 1.6;
+      color: var(--black);
+      background-color: var(--white);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #ddd;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-family: 'Source Serif 4', serif;
+      color: var(--brand-dark);
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--black);
+      font-weight: 600;
+    }
+
+    .padded {
+      padding: 4rem 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .about {
+      background-color: var(--white);
+    }
+
+    .testimonials {
+      background-color: #f0f0f0;
+    }
+
+    .testimonials blockquote {
+      border-left: 4px solid var(--brand-blue);
+      margin: 1.5rem 0;
+      padding-left: 1rem;
+      font-style: italic;
+      color: var(--black);
+    }
+
+    .contact {
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact label {
+      margin: 1rem 0 0.5rem;
+    }
+
+    .contact input,
+    .contact textarea {
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      background-color: #fff;
+      color: var(--black);
+    }
+
+    .contact button {
+      margin-top: 1.5rem;
+      padding: 0.75rem;
+      background-color: var(--brand-blue);
+      color: var(--white);
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .hero {
+      position: relative;
+      background-image: url('https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg');
+      background-size: cover;
+      background-position: center;
+      color: var(--white);
+      text-align: center;
+      padding: 20rem 2rem;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero a.hero-button {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.75rem 1.5rem;
+      background-color: var(--white);
+      color: var(--brand-dark);
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      position: relative;
+      z-index: 2;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .hero a.hero-button:hover {
+      background-color: var(--brand-blue);
+      color: var(--white);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="parisautomation.png" alt="Paris Automation Logo" style="height: 50px; object-fit: contain;">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero unpadded">
+    <h1>Supercharge Your Business with AI</h1>
+    <a href="https://calendly.com" target="_blank" class="hero-button">Learn how</a>
+    <div class="hero-overlay"></div>
+  </section>
+
+<section id="about" class="about padded">
+  <h2>About Us</h2>
+<br>
+  <div style="display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap;">
+    <img src="photo.jpeg" alt="Duff Paris" style="width: 250px; border-radius: 8px; object-fit: cover;">
+    <p style="flex: 1; min-width: 250px;">
+      Hi, I'm Duff Paris, founder of Paris Automation. I've lbeen passionate about programming and technology from a young age, and I've always been excited about finding smarter ways to solve problems. My mission is to help businesses save time and money by implementing intelligent automation solutions tailored to their needs.
+    </p>
+  </div>
+  <br>
+  <p>
+    At Paris Automation, we specialize in crafting efficient, scalable systems that streamline operations and reduce overhead. With a deep understanding of both software development and business workflows, we deliver solutions that integrate seamlessly with your current tools.
+  </p>
+<br>
+  <p>
+    I started this company because I saw small and medium-sized businesses struggling to keep up with modern technology. Helping businesses thrive personally motivates me. I thrive when I see operations run smoothly and owners regain their time and focus. Our philosophy is simple: create solutions that are easy to implement but deliver maximum impact.
+  </p>
+<br>
+  <p>
+    Looking ahead, I envision a world where small businesses can leverage AI as easily as large enterprises, leveling the playing field and unlocking growth opportunities that were once out of reach.
+  </p>
+</section>
+
+
+<section id="testimonials" class="testimonials padded">
+  <h2>What Our Clients Say</h2><br>
+
+  <div style="display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem;">
+    <img src="gino.png" alt="Gino - Granata Music" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px;">
+    <div style="flex: 1; min-width: 250px;">
+      <blockquote>
+        “Working with Duff was a game-changer for Granata Music. He optimized our Shopify website and POS system, making it much easier to manage both in-store and online sales. He also streamlined our lesson scheduling and payments by implementing a SaaS based solution, which has saved us a ton of time and reduced manual work. Before, managing everything felt scattered and time-consuming. Now, our systems run smoothly and efficiently. Duff’s work has truly helped our business grow while giving us more time to focus on our students and customers.”
+        <br><br>
+        — <strong>Gino</strong>, Owner & CEO, <a href="https://granatamusic.com" target="_blank">granatamusic.com</a>
+      </blockquote>
+    </div>
+  </div>
+
+  <div style="display: flex; align-items: flex-start; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem;">
+    <img src="frank.png" alt="Frank Ienzi - Frankly Marketing" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px;">
+    <div style="flex: 1; min-width: 250px;">
+      <blockquote>
+        “Working with Duff has been an outstanding experience. He’s a smart guy with strong communication skills and deep knowledge in his field. Duff builds clean, professional websites and always brings fresh, creative ideas to the table. What really stands out is his positive attitude, hardworking nature, and eagerness to learn. He doesn’t just complete tasks, he offers suggestions, knows automation inside and out, and constantly finds ways to make life easier and better for his clients. If you’re looking for someone reliable, innovative, and driven, I highly recommend working with Duff.”
+        <br><br>
+        — <strong>Frank Ienzi</strong>, Founder & Brand Content Strategist, <a href="https://franklymarketing.ca/" target="_blank">franklymarketing.ca</a>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact padded">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/mnqlrjrv" method="POST">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required />
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required />
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+<br>
+<p>Or send us an email at info@parisautomation.com</p>
+</section>
+
+
+  <footer>
+    &copy; 2025 Paris Automation. All rights reserved.
+  </footer>
+</body>
+</html>
